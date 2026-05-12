@@ -1,0 +1,17 @@
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\Example_2_0.exe.config
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\Example_2_0.exe
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\Example_2_0.pdb
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\OpenTK.dll
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\OpenTK.GLControl.dll
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\OpenTK.pdb
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\OpenTK.xml
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\OpenTK.GLControl.pdb
+D:\Программирование\Example_2_0\Example_2_0\bin\Debug\OpenTK.GLControl.xml
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.csproj.AssemblyReference.cache
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.Form1.resources
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.Properties.Resources.resources
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.csproj.GenerateResource.cache
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.csproj.CoreCompileInputs.cache
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_.B8F631D0.Up2Date
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.exe
+D:\Программирование\Example_2_0\Example_2_0\obj\Debug\Example_2_0.pdb

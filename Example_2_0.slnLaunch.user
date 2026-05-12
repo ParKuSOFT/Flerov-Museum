@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "Example_2_1\\Example_2_1.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
